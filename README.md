@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Anna Luiza Moura 👋
 
-<!--
-**annaluizapm/annaluizapm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+`Computer Science Student` · `Full-Stack Developer in progress` · `English C1`
 
-Here are some ideas to get you started:
+🎓 Computer Science student at [Unisinos](https://www.unisinos.br/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Internet Informatics graduate from SENAC São Leopoldo
+
+🌐 Interested in full-stack development, responsive interfaces, and UX/UI
+
+🛒 Experience with e-commerce, marketplaces, product data, and the Tray platform
+
+✈️ International study experience in London
+
+🔬 R&D Scholar at RNP, contributing as a Web Software Developer to GovExt BR
+
+---
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,express,java,spring,mysql,git,figma&amp;theme=dark" alt="My technology stack">
+</p>
+
+<p>
+  <a href="https://www.linkedin.com/in/anna-luiza-pires-moura-3aa748293">LinkedIn</a> ·
+  <a href="mailto:annaluizapm2007@gmail.com">Email</a>
+</p>
