@@ -1,6 +1,6 @@
 ### Hi, I'm Anna Luiza Moura 👋
 
-`Computer Science Student` · `Full-Stack Developer in progress` · `English C1`
+`Computer Science Student` · `Full-Stack Developer` · `English C1`
 
 🎓 Computer Science student at [Unisinos](https://www.unisinos.br/)
 
